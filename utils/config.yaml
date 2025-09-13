@@ -1,0 +1,4 @@
+kafka:
+  bootstrap: 'kafka:9092'
+jdbc:
+  postgres: 'jdbc:postgresql://postgres:5432/cricket_dw'

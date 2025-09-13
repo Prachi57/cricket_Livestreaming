@@ -1,0 +1,4 @@
+player_id,name,country,role,batting_style,bowling_style
+1,Virat Kohli,India,Batter,Right-hand bat,
+2,Joe Root,England,Batter,Right-hand bat,
+3,Jasprit Bumrah,India,Bowler,Right-hand bat,Right-arm fast
